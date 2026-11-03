@@ -1,0 +1,29 @@
+{
+  "FormKey": "00D87F:MODspider.esp",
+  "VersionControl": 8425,
+  "EditorID": "MOD01EasterEggPrize",
+  "ObjectBounds": {
+    "First": "-13, -6, -10",
+    "Second": "13, 6, 13"
+  },
+  "PreviewTransform": "23EA0E:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Consolation Prize"
+  },
+  "Model": {
+    "File": "SetDressing\\TeddyBear\\ToyTeddyBearClean01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "1B3FAC:Fallout4.esm"
+  ],
+  "Value": 16,
+  "Weight": 1.6,
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 4
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "FormKey": "17E705:Fallout4.esm",
+  "EditorID": "LCharRadScorpionLegendary",
+  "FormVersion": 130,
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "02A458:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "02A458:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 15,
+        "Reference": "001745:MODspider.esp"
+      }
+    }
+  ]
+}

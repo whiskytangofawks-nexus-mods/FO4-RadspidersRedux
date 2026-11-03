@@ -1,0 +1,205 @@
+{
+  "FormKey": "008C72:MODspider.esp",
+  "MajorRecordFlagsRaw": 8192,
+  "VersionControl": 8435,
+  "EditorID": "MOD01RefugeeTerminal01",
+  "Fallout4MajorRecordFlags": [
+    "0x2000"
+  ],
+  "ObjectBounds": {
+    "First": "-20, -88, 0",
+    "Second": "20, 19, 93"
+  },
+  "WelcomeText": {
+    "TargetLanguage": "English",
+    "Value": "Welcome Mister Fresco!"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Terminal"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOnChairPlayerHouse.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "10F78B:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0A56D7:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Holotapes": [],
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal3rdP.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, -61, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Fixed this old terminal"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing"
+      },
+      "Type": "DisplayText",
+      "ItemId": 2,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "March 4th 2078,\r\n\r\nAlright I managed to fix this old terminal that we found in this sewer drain, the place already looked well lived in (maybe homeless people) but anyways we left Vault 111 almost six months ago. \r\n\r\nSeveral of us split from the main group to look for family and friends while those who traveled with me headed West. \r\n\r\nWe are only a fraction of the people we had now, only 13 of us are living down here. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Supply Management"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing"
+      },
+      "Type": "DisplayText",
+      "ItemId": 3,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "March 20th 2078,\r\n\r\nIn the supply caches we listed:\r\n\r\n6 - Spare Vault Suits\r\n28 - Packages of prepackaged food (thank god for those preservatives)\r\n3 - Batons\r\n4 - 10mm Pistols\r\n234 - Rounds of 10mm ammo\r\n6 - Security armor sets\r\n3 - Individual security helmets\r\n14 - Stimpaks\r\n3 - Radaway (this could get dangerous)\r\n4 - Rad-x\r\n16 - Water (purified)"
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Resources"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing"
+      },
+      "Type": "DisplayText",
+      "ItemId": 4,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "March 22th 2078,\r\n\r\nSo I found out people have been going through the supply caches without my permission, do they not understand our supplies are dire?\r\n\r\nWe have Herman and Henry scavenging out there. We gave them our quality suits and weaponry. Hopefully they don't come back empty handed.\r\n\r\nPeople are frustrated and I understand that, I'm trying to be a good leader unlike the Overseer. Please just give it some time guys."
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Ticking?"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing"
+      },
+      "Type": "DisplayText",
+      "ItemId": 5,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "April 6th 2078,\r\n\r\nAlright I'm not a plumber but ticking in the pipes does not sound normal at all. We sent Mara up through the pipes a few hours ago, we have not heard from her since.\r\n\r\nI swear she is either stuck or some kind of animal got through the pipes, probably a stray dog. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Disappearance"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing"
+      },
+      "Type": "DisplayText",
+      "ItemId": 6,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "April 17th 2078,\r\n\r\nAlright so Edwin, Ross and Nestor went through the pipes and they could not find even the remains of Mara. \r\n\r\nI'm worried, but if there are no remains it means she must have left through the pipes. \r\n\r\n\r\n\r\nOn the bright side Herman and Henry managed to find a crashed Super Duper Mart shipping truck, we have a lot of resources. But they brought in a few new faces, two little kids and three women. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Fighting"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing"
+      },
+      "Type": "DisplayText",
+      "ItemId": 7,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "May 10th 2078,\r\n\r\n\r\nWe did so well, we got our first really bad fight today. Fists were flying and I can tell it was one of those three girls who started the fight. \r\n\r\n\r\nHerman looks like he had a sprain so we got to send Henry up top with Clint. Though Clint has been nothing but quiet this whole time. I'm worried about the man's mental state."
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Tick, Tick, Tick."
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing"
+      },
+      "Type": "DisplayText",
+      "ItemId": 8,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "May 29th 2078,\r\n\r\nThe ticking came back. This time it is more detectable from where it is coming from. \r\n\r\nI sent one of the new girls and Clint into the pipes, this time with pistols. They shot at something but the new girl had a huge bite mark in her arm.\r\n\r\n\r\nI knew it was some fucking animal, but hopefully it doesn't have any disease or fleas."
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Emergency"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing"
+      },
+      "Type": "DisplayText",
+      "ItemId": 9,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "June 12th 2078,\r\n\r\nAll the new girls, the two children and Herman are all gone. Most of our supply cache is gone too. Knew nothing good was coming out of this.\r\n\r\nI'm sending Henry and Clint up top and hopefully they can get something just for a week. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "I'm Sorry"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing"
+      },
+      "Type": "DisplayText",
+      "ItemId": 10,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "July 3rd 2078,\r\n\r\nTo those who are reading this, you will be dead soon. I'll grab some security armor and head out of this place. \r\n\r\nYou guys can fend for your own supplies now there is just enough for one of you though. Seriously guys fuck you.\r\n\r\nI was trying to help but you, Clint, trying to smother me in my sleep is enough. \r\n\r\nBy the way I knew what the ticking was since the middle of June. I didn't trust anyone to not read my terminal. There are giant fucking spiders in the pipes. \r\n\r\nI don't know where they came from and I don't care. \r\n\r\nFuck you guys, I'm heading out, fight for your own supplies and try to fend off those spiders. \r\n\r\nSincerely, the one man who was trying to fucking help you guys and keep us together."
+      }
+    }
+  ],
+  "MajorFlags": [
+    "0x2000"
+  ]
+}

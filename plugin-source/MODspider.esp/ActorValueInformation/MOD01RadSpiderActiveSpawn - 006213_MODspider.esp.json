@@ -1,0 +1,16 @@
+{
+  "FormKey": "006213:MODspider.esp",
+  "VersionControl": 8431,
+  "EditorID": "MOD01RadSpiderActiveSpawn",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "DefaultValue": 0.0,
+  "Flags": [
+    "DefaultToZero",
+    "MinimumOne",
+    "MaximumTen"
+  ],
+  "Type": "Variable"
+}

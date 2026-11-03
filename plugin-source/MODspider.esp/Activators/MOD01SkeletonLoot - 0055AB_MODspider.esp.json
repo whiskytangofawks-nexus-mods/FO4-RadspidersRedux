@@ -1,0 +1,52 @@
+{
+  "FormKey": "0055AB:MODspider.esp",
+  "MajorRecordFlagsRaw": 68289024,
+  "VersionControl": 8422,
+  "EditorID": "MOD01SkeletonLoot",
+  "Fallout4MajorRecordFlags": [
+    "0x200",
+    "Dangerous_OffLimits_InteriorCell",
+    "0x100000",
+    "0x4000000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "bobbyPinBoxSCRIPT",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LL_BobbyPinBox",
+            "Object": "0055AA:MODspider.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-26, -43, -1",
+    "Second": "49, 47, 60"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Vault-Tec Security Armor"
+  },
+  "Model": {
+    "File": "SetDressing\\Skeletons\\armyskeleton01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Take"
+  },
+  "Flags": [
+    "IgnoredBySandbox"
+  ],
+  "MajorFlags": [
+    "HiddenFromLocalMap",
+    "Dangerous",
+    "IgnoreObjectInteraction",
+    "NavMeshGenerationFilter"
+  ]
+}

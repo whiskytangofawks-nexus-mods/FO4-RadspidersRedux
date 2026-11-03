@@ -1,0 +1,46 @@
+{
+  "FormKey": "000F9E:MODspider.esp",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 8421,
+  "EditorID": "MOD01UnarmedRadSpider",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Unarmed Rad Spider"
+  },
+  "ObjectEffect": "000F9D:MODspider.esp",
+  "EquipmentType": "013F45:Fallout4.esm",
+  "Keywords": [
+    "02405E:Fallout4.esm",
+    "05240E:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 0.68,
+  "MinRange": 500.0,
+  "MaxRange": 2000.0,
+  "DamageOutOfRangeMult": 0.5,
+  "Flags": [
+    "CritEffectOnDeath",
+    "CannotDrop",
+    "NotPlayable"
+  ],
+  "BaseDamage": 10,
+  "SoundLevel": "Normal",
+  "AnimationAttackSeconds": 1.1222221,
+  "ActionPointCost": 20.0,
+  "Stagger": "Small",
+  "Unknown3": 2139095039,
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "ImpactDataSet": "024066:Fallout4.esm",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

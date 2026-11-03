@@ -1,0 +1,47 @@
+{
+  "FormKey": "00268B:MODspider.esp",
+  "VersionControl": 8426,
+  "EditorID": "MOD01StingWingCorpse",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "AudioContainerNoAnimScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "OpenSound",
+            "Object": "0A5013:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CloseSound",
+            "Object": "0A5014:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-34, -38, 6",
+    "Second": "34, 38, 96"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Stingwing"
+  },
+  "Model": {
+    "File": "LoadScreenArt\\CreatureStingwing.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "074D12:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ]
+}

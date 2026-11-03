@@ -1,0 +1,18 @@
+{
+  "FormKey": "00714E:MODspider.esp",
+  "VersionControl": 8431,
+  "EditorID": "MOD01LCharRadSpiderBoss",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "01198B:MODspider.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

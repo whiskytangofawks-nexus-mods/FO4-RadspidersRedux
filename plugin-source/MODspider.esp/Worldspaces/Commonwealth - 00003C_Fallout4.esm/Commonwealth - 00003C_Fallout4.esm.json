@@ -1,0 +1,70 @@
+{
+  "FormKey": "00003C:Fallout4.esm",
+  "VersionControl": 8413,
+  "EditorID": "Commonwealth",
+  "Version2": 15,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Commonwealth"
+  },
+  "Location": "002CF0:Fallout4.esm",
+  "Climate": "00015F:Fallout4.esm",
+  "Water": "000018:Fallout4.esm",
+  "LodWater": "000018:Fallout4.esm",
+  "LodWaterHeight": 450.0,
+  "LandDefaults": {
+    "DefaultWaterHeight": 450.0
+  },
+  "MapImage": "Interface\\Pip-Boy\\WorldMap_d.dds",
+  "MapData": {
+    "NorthwestCellCoords": "-33, 25",
+    "SoutheastCellCoords": "28, -36"
+  },
+  "WorldMapOffsetScale": 1.0,
+  "DistantLodMultiplier": 1.0,
+  "ObjectBoundsMin": "-96, -96",
+  "ObjectBoundsMax": "96, 96",
+  "Music": "01ED25:Fallout4.esm",
+  "WaterEnvironmentMap": "data\\Textures\\Shared\\Cubemaps\\mipblur_DefaultOutside1.dds",
+  "TopCell": {
+    "FormKey": "018AA2:Fallout4.esm",
+    "IsCompressed": true,
+    "MajorRecordFlagsRaw": 263168,
+    "Fallout4MajorRecordFlags": [
+      "0x400",
+      "Compressed"
+    ],
+    "Flags": [
+      "HasWater"
+    ],
+    "Grid": {},
+    "WaterHeight": 3.4028235E+38,
+    "Regions": [
+      "049BE0:Fallout4.esm"
+    ],
+    "Persistent": [
+      {
+        "MutagenObjectType": "PlacedObject",
+        "FormKey": "001771:MODspider.esp",
+        "MajorRecordFlagsRaw": 1024,
+        "VersionControl": 8440,
+        "EditorID": "MOD01SewerEntranceExt",
+        "Fallout4MajorRecordFlags": [
+          "0x400"
+        ],
+        "Base": "146F36:Fallout4.esm",
+        "TeleportDestination": {
+          "Door": "0206A7:MODspider.esp",
+          "Position": "450.27155, 3829.8577, 157.81914",
+          "Rotation": "0.024431136, 0.09697872, -1.3235892"
+        },
+        "Position": "-90154.19, 54378.203, 5483.8613"
+      }
+    ],
+    "MajorFlags": [
+      "Persistent",
+      "0x40000"
+    ]
+  },
+  "SubCellsTimestamp": 8558
+}

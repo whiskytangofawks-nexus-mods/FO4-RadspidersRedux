@@ -1,0 +1,168 @@
+{
+  "FormKey": "001746:MODspider.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 8558,
+  "EditorID": "MOD01LvlRadSpiderLegendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "MirelurkQueenAcidScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PMirelurkQueenSpitImpact",
+            "Object": "0BB962:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PAmmoMirelurkQueen",
+            "Object": "00F300:MODspider.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PWeapMirelurkQueenLeft",
+            "Object": "00F2FF:MODspider.esp"
+          }
+        ]
+      },
+      {
+        "Name": "MirelurkQueenSpawnScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "XMarker"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkQueenDropSpawn",
+            "Object": "006214:MODspider.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkQueenActiveSpawn",
+            "Object": "006213:MODspider.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PMirelurkQueenSpitImpact",
+            "Object": "0BB962:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 19,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 12
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "6559",
+  "Unknown": -8944,
+  "Factions": [
+    {
+      "Faction": "000FAA:MODspider.esp"
+    }
+  ],
+  "DeathItem": "000FAD:MODspider.esp",
+  "Voice": "0636A5:Fallout4.esm",
+  "DefaultTemplate": "001745:MODspider.esp",
+  "TemplateActors": {
+    "TraitTemplate": "001745:MODspider.esp",
+    "StatsTemplate": "001745:MODspider.esp",
+    "FactionsTemplate": "001745:MODspider.esp",
+    "SpellListTemplate": "001745:MODspider.esp",
+    "AiDataTemplate": "001745:MODspider.esp",
+    "BaseDataTemplate": "001745:MODspider.esp",
+    "InventoryTemplate": "001745:MODspider.esp",
+    "AttackDataTemplate": "001745:MODspider.esp",
+    "KeywordsTemplate": "001745:MODspider.esp"
+  },
+  "Race": "00202B:MODspider.esp",
+  "ActorEffect": [
+    "1FA242:Fallout4.esm",
+    "00F739:MODspider.esp"
+  ],
+  "Skin": "000F9B:MODspider.esp",
+  "FarAwayModel": "000F9B:MODspider.esp",
+  "AttackRace": "0636AB:Fallout4.esm",
+  "CombatOverridePackageList": "0AC517:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 200.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 160.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 110.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 40.0
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 2000,
+  "AggroRadiusWarnOrAttack": 1500,
+  "AggroRadiusAttack": 1000,
+  "Packages": [
+    "0AC50C:Fallout4.esm",
+    "0AC4FA:Fallout4.esm",
+    "0AC50E:Fallout4.esm"
+  ],
+  "Keywords": [
+    "22FC80:Fallout4.esm",
+    "1CF26C:Fallout4.esm"
+  ],
+  "Class": "05F96F:Fallout4.esm",
+  "CalculatedHealth": 140,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 63,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "000FAF:MODspider.esp",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.8,
+  "NAM7": 0.0,
+  "HeightMax": 0.8,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "1443D8:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

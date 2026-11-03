@@ -1,0 +1,21 @@
+{
+  "FormKey": "007445:MODspider.esp",
+  "VersionControl": 8423,
+  "EditorID": "MOD01SewerKey",
+  "ObjectBounds": {
+    "First": "-4, -7, -2",
+    "Second": "2, 15, 5"
+  },
+  "PreviewTransform": "248894:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fortification Key"
+  },
+  "Model": {
+    "File": "Props\\Key03.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "022CE3:Fallout4.esm"
+  ]
+}

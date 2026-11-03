@@ -1,0 +1,827 @@
+{
+  "FormKey": "00A56E:MODspider.esp",
+  "VersionControl": 8436,
+  "EditorID": "MOD01RadSpiderRace2",
+  "AnimationSound": "142433:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Hallucinogenic Rad Spider"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "ActorEffect": [
+    "1CCDA3:Fallout4.esm",
+    "00F739:MODspider.esp"
+  ],
+  "Skin": "0636A4:Fallout4.esm",
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "LeftLegUnderArmor"
+    ]
+  },
+  "Keywords": [
+    "02866C:Fallout4.esm",
+    "005A71:MODspider.esp"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002D8:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002D9:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DC:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002E0:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002EA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Height": {
+    "Male": 1.0,
+    "Female": 1.03
+  },
+  "DefaultWeight": {
+    "Male": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    },
+    "Female": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    }
+  },
+  "Flags": [
+    "TiltFrontBack",
+    "TiltLeftRight",
+    "Swims",
+    "Walks",
+    "SpellsAlignWithMagicNode",
+    "UseWorldRaycastsForFootIK",
+    "CantOpenDoors",
+    "DontShowWeaponBlood",
+    "CanDualWield",
+    "CanMeleeWhenKnockedDown",
+    "Ungendered",
+    "0x400000000000",
+    "CannotUsePlayableItems"
+  ],
+  "AccelerationRate": 1.0,
+  "DecelerationRate": 0.25,
+  "Size": "Large",
+  "Unknown": "0xFFFFFFFFFFFFFFFF",
+  "AimAngleTolerance": 20.0,
+  "AngularAccelerationRate": 0.25,
+  "AngularTolerance": 5.0,
+  "Unknown2": "0x00000000000000000000000000000000000000000000000000000000000096C300000000",
+  "SeverableExplosion": "0824EF:Fallout4.esm",
+  "SeverableImpactDataSet": "07D6AE:Fallout4.esm",
+  "ExplodableExplosion": "0824EF:Fallout4.esm",
+  "ExplodableImpactDataSet": "07D6AE:Fallout4.esm",
+  "OnCrippleExplosion": "0824EF:Fallout4.esm",
+  "OnCrippleImpactDataSet": "07D6AE:Fallout4.esm",
+  "OrientationLimitsPitch": 90.0,
+  "OrientationLimitsRoll": 90.0,
+  "SkeletalModel": {
+    "Male": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\Radscorpion\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\Mirelurk\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "MovementTypeNames": [
+    "WALK",
+    "RUN1",
+    "SNEK",
+    "BLDO",
+    "SWIM"
+  ],
+  "Voices": {
+    "Male": "0636A5:Fallout4.esm",
+    "Female": "013ADD:Fallout4.esm"
+  },
+  "NumberOfTintsInList": 1139,
+  "FacegenMainClamp": 5.0,
+  "FacegenFaceClamp": 3.0,
+  "Attacks": [
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "AttackAngle": 90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_9_Mirrored",
+      "RequiredSlot": "01A02F:Fallout4.esm",
+      "Description": "defence use for Right side"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115EB0:Fallout4.esm",
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_4_Mirrored",
+      "RequiredSlot": "12FB50:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1_Mirrored",
+      "RequiredSlot": "013F42:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "AttackAngle": -90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_9",
+      "RequiredSlot": "01A02F:Fallout4.esm",
+      "Description": "defence use for left side"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": -90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3",
+      "RequiredSlot": "0A2710:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115EB0:Fallout4.esm",
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_4",
+      "RequiredSlot": "12FB50:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.8,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_2",
+      "RequiredSlot": "013F45:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1",
+      "RequiredSlot": "013F43:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_10"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": 90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3_Mirrored",
+      "RequiredSlot": "049BE6:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_8_Mirrored",
+      "RequiredSlot": "049BE6:Fallout4.esm",
+      "Description": "Right Forward Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "syncAttackBloodbugHumanSyphon1stP_Bloodbug"
+    },
+    {
+      "AttackData": {},
+      "AttackEvent": "meleeStart_2_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "AttackAngle": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_7",
+      "RequiredSlot": "0A2710:Fallout4.esm",
+      "Description": "Left Strafe Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_8",
+      "RequiredSlot": "0A2710:Fallout4.esm",
+      "Description": "Left Forward Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_7_Mirrored",
+      "RequiredSlot": "049BE6:Fallout4.esm",
+      "Description": "Right Strafe Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_10_Mirrored"
+    },
+    {
+      "AttackData": {},
+      "AttackEvent": "meleeStart_6_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115EB0:Fallout4.esm",
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": -90.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_5",
+      "RequiredSlot": "12FB50:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.8,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "AttackAngle": 90.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_6",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "2 hit Forward Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115EB0:Fallout4.esm",
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": 90.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_5_Mirrored",
+      "RequiredSlot": "12FB50:Fallout4.esm"
+    }
+  ],
+  "BodyData": {
+    "Male": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanMale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    },
+    "Female": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanFemale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BodyPartData": "00713E:MODspider.esp",
+  "BehaviorGraph": {
+    "Male": {
+      "File": "Actors\\Radscorpion\\RadScorpionProject.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "Actors\\Mirelurk\\MirelurkProject.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "ImpactMaterialType": "02295A:Fallout4.esm",
+  "MeatCapTextureSet": "07D6B5:Fallout4.esm",
+  "CollarTextureSet": "0C32D2:Fallout4.esm",
+  "SoundOpenCorpse": "0A5013:Fallout4.esm",
+  "SoundCloseCorpse": "0A5014:Fallout4.esm",
+  "BipedObjects": [
+    {
+      "Key": "HairTop",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "HairLong",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "FaceGenHead",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Body",
+      "Value": {
+        "Name": "BODY"
+      }
+    },
+    {
+      "Key": "LeftHand",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightHand",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoUnderArmor",
+      "Value": {
+        "Name": "TAIL"
+      }
+    },
+    {
+      "Key": "LeftArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegUnderArmor",
+      "Value": {
+        "Name": "Spit"
+      }
+    },
+    {
+      "Key": "RightLegUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Headband",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Eyes",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Beard",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Mouth",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Neck",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Ring",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Scalp",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Decapitation",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed54",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed55",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed56",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed57",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed58",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Shield",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Pipboy",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "FX",
+      "Value": {
+        "Name": "FX01"
+      }
+    }
+  ],
+  "EquipmentFlags": [
+    "HandToHand",
+    "OneHandSword",
+    "OneHandDagger",
+    "OneHandAxe",
+    "OneHandMace",
+    "TwoHandSword",
+    "TwoHandAxe",
+    "Bow",
+    "Staff",
+    "Gun",
+    "Grenade",
+    "Mine",
+    "Spell",
+    "Shield",
+    "Torch",
+    "0x8000",
+    "0x10000",
+    "0x20000",
+    "0x40000",
+    "0x80000",
+    "0x100000",
+    "0x200000",
+    "0x400000",
+    "0x800000",
+    "0x1000000",
+    "0x2000000",
+    "0x4000000",
+    "0x8000000",
+    "0x10000000",
+    "0x20000000",
+    "0x40000000",
+    "0x80000000",
+    "0x0"
+  ],
+  "EquipmentSlots": [
+    {
+      "Slot": "013F42:Fallout4.esm"
+    },
+    {
+      "Slot": "013F43:Fallout4.esm"
+    },
+    {
+      "Slot": "01A02F:Fallout4.esm"
+    },
+    {
+      "Slot": "136255:Fallout4.esm"
+    },
+    {
+      "Slot": "136256:Fallout4.esm"
+    },
+    {
+      "Slot": "04334F:Fallout4.esm"
+    }
+  ],
+  "UnarmedWeapon": "009DA2:MODspider.esp",
+  "FaceFxPhonemes": {
+    "ForceNames": true,
+    "Aah_LipBigAah": {
+      "Name": "IY"
+    },
+    "BigAah_LipDST": {
+      "Name": "IH"
+    },
+    "BMP_LipEee": {
+      "Name": "Eh"
+    },
+    "ChJSh_LipFV": {
+      "Name": "EY"
+    },
+    "DST_LipK": {
+      "Name": "AE"
+    },
+    "Eee_LipL": {
+      "Name": "AA"
+    },
+    "Eh_LipR": {
+      "Name": "AW"
+    },
+    "FV_LipTh": {
+      "Name": "AY"
+    },
+    "I": {
+      "Name": "AH"
+    },
+    "K": {
+      "Name": "AO"
+    },
+    "N": {
+      "Name": "OY"
+    },
+    "Oh": {
+      "Name": "OW"
+    },
+    "OohQ": {
+      "Name": "UH"
+    },
+    "R": {
+      "Name": "UW"
+    },
+    "Th": {
+      "Name": "ER"
+    },
+    "W": {
+      "Name": "AX"
+    },
+    "Unknowns": [
+      {
+        "Name": "S"
+      },
+      {
+        "Name": "SH"
+      },
+      {
+        "Name": "Z"
+      },
+      {
+        "Name": "ZH"
+      },
+      {
+        "Name": "F"
+      },
+      {
+        "Name": "th"
+      },
+      {
+        "Name": "V"
+      },
+      {
+        "Name": "DH"
+      },
+      {
+        "Name": "M"
+      },
+      {
+        "Name": "N"
+      },
+      {
+        "Name": "NG"
+      },
+      {
+        "Name": "L"
+      },
+      {
+        "Name": "R"
+      },
+      {
+        "Name": "W"
+      },
+      {
+        "Name": "Y"
+      },
+      {
+        "Name": "HH"
+      },
+      {
+        "Name": "B"
+      },
+      {
+        "Name": "D"
+      },
+      {
+        "Name": "JH"
+      },
+      {
+        "Name": "G"
+      },
+      {
+        "Name": "P"
+      },
+      {
+        "Name": "T"
+      },
+      {
+        "Name": "K"
+      },
+      {
+        "Name": "CH"
+      },
+      {
+        "Name": "SIL"
+      },
+      {
+        "Name": "SHORTSIL"
+      },
+      {
+        "Name": "FLAP"
+      }
+    ]
+  },
+  "BaseMovementDefault": "060A9D:Fallout4.esm",
+  "SubgraphTemplateRace": "0636AB:Fallout4.esm",
+  "IdleChatterTimeMin": 4.0,
+  "IdleChatterTimeMax": 14.0,
+  "MorphValuesLastIndex": -2147483648,
+  "BoneData": {}
+}

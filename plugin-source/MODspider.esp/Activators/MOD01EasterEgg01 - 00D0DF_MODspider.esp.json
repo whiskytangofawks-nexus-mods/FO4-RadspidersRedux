@@ -1,0 +1,115 @@
+{
+  "FormKey": "00D0DF:MODspider.esp",
+  "MajorRecordFlagsRaw": 1073741824,
+  "VersionControl": 8558,
+  "EditorID": "MOD01EasterEgg01",
+  "Fallout4MajorRecordFlags": [
+    "0x40000000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "DefaultShowMessageOnActivateRef",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MessageToShow",
+            "Object": "00D0DE:MODspider.esp"
+          }
+        ]
+      },
+      {
+        "Name": "defaultdisablehavokonload",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "HavokOnActivate"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "HavokOnZKey"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "HavokOnHit"
+          }
+        ]
+      },
+      {
+        "Name": "TrapIED",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "TrapDisarmXPReward",
+            "Object": "22499C:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "TrapIEDExplosion",
+            "Object": "1CFB0F:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "DisarmDisables",
+            "Data": true
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "TrapDisarmedReward",
+            "Object": "00D880:MODspider.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DisarmSound",
+            "Object": "1CF633:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-15, -11, 0",
+    "Second": "15, 12, 17"
+  },
+  "PreviewTransform": "03F898:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "You Found the Easter Egg!"
+  },
+  "Model": {
+    "File": "Props\\DeathclawEgg\\wholeEgg.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "00D0E1:MODspider.esp"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 5,
+      "DESTCount": 2
+    },
+    "Stages": [
+      {
+        "HealthPercent": 99,
+        "SelfDamagePerSecond": 5
+      },
+      {
+        "HealthPercent": 5,
+        "Index": 1,
+        "ModelDamageStage": 1,
+        "Flags": [
+          "Disable",
+          "Destroy"
+        ],
+        "Explosion": "01F8C5:Fallout4.esm"
+      }
+    ]
+  },
+  "MarkerColor": "#00CC4C33",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Celebrate"
+  },
+  "Flags": [],
+  "MajorFlags": [
+    "NavMeshGenerationGround"
+  ]
+}

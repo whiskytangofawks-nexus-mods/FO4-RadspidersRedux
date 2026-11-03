@@ -1,0 +1,32 @@
+{
+  "FormKey": "00F300:MODspider.esp",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 8431,
+  "EditorID": "MOD01AmmoRadSpider",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Spider Spray"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Keywords": [
+    "0F4AE8:Fallout4.esm"
+  ],
+  "Projectile": "00F301:MODspider.esp",
+  "Flags": [
+    "IgnoresNormalWeaponResistance",
+    "NonPlayable"
+  ],
+  "ShortName": {
+    "TargetLanguage": "English",
+    "Value": "Spray"
+  },
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

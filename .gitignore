@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/.gitattributes
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Radspiders\ Redux.manifest.json
+/MODspider\ -\ Main.ba2
+/MODspider\ -\ Textures.ba2

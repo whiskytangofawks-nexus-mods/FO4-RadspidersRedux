@@ -1,0 +1,33 @@
+{
+  "FormKey": "0086B4:MODspider.esp",
+  "MajorRecordFlagsRaw": 131072,
+  "VersionControl": 8431,
+  "EditorID": "MOD01Candle",
+  "Fallout4MajorRecordFlags": [
+    "Dangerous_OffLimits_InteriorCell"
+  ],
+  "ObjectBounds": {
+    "First": "-9, -10, -18",
+    "Second": "9, 10, 12"
+  },
+  "Time": -1,
+  "Radius": 120,
+  "Color": "#00F3B89E",
+  "Flags": [
+    "0x1",
+    "Flicker",
+    "ShadowOmnidirectional"
+  ],
+  "FalloffExponent": 1.0,
+  "FOV": 90.0,
+  "NearClip": 7.2174,
+  "FlickerPeriod": 0.33333334,
+  "FlickerIntensityAmplitude": 0.45,
+  "FlickerMovementAmplitude": 0.5,
+  "Scalar": 1.0,
+  "Exponent": 2.0,
+  "FadeValue": 1.0,
+  "MajorFlags": [
+    "0x20000"
+  ]
+}

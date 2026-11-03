@@ -1,0 +1,65 @@
+{
+  "FormKey": "02A458:MODspider.esp",
+  "EditorID": "LCharRadScorpionLegendary_vanilla",
+  "FormVersion": 130,
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "17E6FE:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 15,
+        "Reference": "001745:MODspider.esp"
+      }
+    },
+    {
+      "Data": {
+        "Level": 22,
+        "Reference": "17E6FF:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 26,
+        "Reference": "17E701:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 38,
+        "Reference": "17E700:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 46,
+        "Reference": "17E702:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 54,
+        "Reference": "17E703:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 64,
+        "Reference": "17E704:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

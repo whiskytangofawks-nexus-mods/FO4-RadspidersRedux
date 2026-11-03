@@ -1,0 +1,81 @@
+{
+  "FormKey": "000FB6:MODspider.esp",
+  "VersionControl": 8438,
+  "EditorID": "MOD01LCharRadSpider",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "010A40:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "010A40:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0111DB:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 18,
+        "Reference": "01949D:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 26,
+        "Reference": "01197C:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 38,
+        "Reference": "011981:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 48,
+        "Reference": "01949F:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 55,
+        "Reference": "011985:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 60,
+        "Reference": "0194A1:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 70,
+        "Reference": "011989:MODspider.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

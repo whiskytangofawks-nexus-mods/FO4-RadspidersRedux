@@ -1,0 +1,29 @@
+{
+  "FormKey": "000FA0:MODspider.esp",
+  "VersionControl": 8438,
+  "EditorID": "MOD01crGlowingRadspiderCloak",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Radiation Cloak"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Flags": [
+    "ManualCostCalc",
+    "AreaEffectIgnoresLOS"
+  ],
+  "Type": "Ability",
+  "ChargeTime": 1.0,
+  "Effects": [
+    {
+      "BaseEffect": "17FCED:Fallout4.esm",
+      "Data": {
+        "Magnitude": 7.0,
+        "Area": 20
+      }
+    }
+  ]
+}

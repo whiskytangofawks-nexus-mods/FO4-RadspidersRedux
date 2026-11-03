@@ -1,0 +1,18 @@
+{
+  "FormKey": "00D880:MODspider.esp",
+  "VersionControl": 8423,
+  "EditorID": "MOD01_EasterEggPrize",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00D87F:MODspider.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

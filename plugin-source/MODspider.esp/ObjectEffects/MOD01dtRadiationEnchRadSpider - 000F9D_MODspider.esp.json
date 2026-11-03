@@ -1,0 +1,23 @@
+{
+  "FormKey": "000F9D:MODspider.esp",
+  "VersionControl": 8421,
+  "EditorID": "MOD01dtRadiationEnchRadSpider",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Radiation Damage"
+  },
+  "Flags": [
+    "ExtendDurationOnRecast"
+  ],
+  "CastType": "FireAndForget",
+  "TargetType": "Touch",
+  "EnchantType": "Enchantment",
+  "Effects": [
+    {
+      "BaseEffect": "0DCDFA:Fallout4.esm",
+      "Data": {
+        "Magnitude": 1.0
+      }
+    }
+  ]
+}

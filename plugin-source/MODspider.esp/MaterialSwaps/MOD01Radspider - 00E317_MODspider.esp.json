@@ -1,0 +1,11 @@
+{
+  "FormKey": "00E317:MODspider.esp",
+  "VersionControl": 8558,
+  "EditorID": "MOD01Radspider",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\RadScorpion\\RadScorpion1.BGSM",
+      "ReplacementMaterial": "Radspider\\RadspiderDefault.BGSM"
+    }
+  ]
+}

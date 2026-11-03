@@ -1,0 +1,23 @@
+{
+  "FormKey": "000FAA:MODspider.esp",
+  "VersionControl": 8425,
+  "EditorID": "MOD01RadSpiderFaction",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Rad Spider Faction"
+  },
+  "Relations": [
+    {
+      "Target": "000FAA:MODspider.esp",
+      "Reaction": "Ally"
+    }
+  ],
+  "Flags": [
+    "HiddenFromPC"
+  ],
+  "CrimeValues": {
+    "Arrest": true,
+    "AttackOnSight": true
+  },
+  "VendorValues": {}
+}

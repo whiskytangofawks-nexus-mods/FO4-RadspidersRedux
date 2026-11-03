@@ -1,0 +1,104 @@
+{
+  "FormKey": "002FD9:MODspider.esp",
+  "EditorID": "MOD01RadSpiderATS",
+  "Tags": [
+    {
+      "Sound": "1436DD:Fallout4.esm",
+      "Action": "AttackA"
+    },
+    {
+      "Sound": "16445B:Fallout4.esm",
+      "Action": "CrippleIdle"
+    },
+    {
+      "Action": "BreatheRun"
+    },
+    {
+      "Sound": "148B9A:Fallout4.esm",
+      "Action": "CrippleAttack"
+    },
+    {
+      "Sound": "148B99:Fallout4.esm",
+      "Action": "InjuredCriticalLeg"
+    },
+    {
+      "Sound": "1436E0:Fallout4.esm",
+      "Action": "AttackD"
+    },
+    {
+      "Sound": "148B9B:Fallout4.esm",
+      "Action": "InjuredStaggerMedium"
+    },
+    {
+      "Sound": "148B9B:Fallout4.esm",
+      "Action": "InjuredStaggerForward"
+    },
+    {
+      "Sound": "1436E4:Fallout4.esm",
+      "Action": "AttackG"
+    },
+    {
+      "Sound": "1436DF:Fallout4.esm",
+      "Action": "AttackC"
+    },
+    {
+      "Sound": "14DA76:Fallout4.esm",
+      "Action": "FootWalkInjured"
+    },
+    {
+      "Sound": "148B99:Fallout4.esm",
+      "Action": "InjuredCriticalClaw"
+    },
+    {
+      "Sound": "148B9B:Fallout4.esm",
+      "Action": "InjuredStaggerSmall"
+    },
+    {
+      "Sound": "1436E2:Fallout4.esm",
+      "Action": "AttackEquip"
+    },
+    {
+      "Sound": "148B9D:Fallout4.esm",
+      "Action": "WarnB"
+    },
+    {
+      "Sound": "148B99:Fallout4.esm",
+      "Action": "InjuredCriticalTail"
+    },
+    {
+      "Sound": "1436E5:Fallout4.esm",
+      "Action": "AttackH"
+    },
+    {
+      "Sound": "1436E3:Fallout4.esm",
+      "Action": "AttackF"
+    },
+    {
+      "Sound": "148B9C:Fallout4.esm",
+      "Action": "InjuredRecoilB"
+    },
+    {
+      "Sound": "148B9C:Fallout4.esm",
+      "Action": "InjuredRecoilA"
+    },
+    {
+      "Sound": "148B9B:Fallout4.esm",
+      "Action": "InjuredStaggerLarge"
+    },
+    {
+      "Action": "WarnA"
+    },
+    {
+      "Sound": "1436E1:Fallout4.esm",
+      "Action": "AttackE"
+    },
+    {
+      "Sound": "148B99:Fallout4.esm",
+      "Action": "InjuredCriticalHead"
+    },
+    {
+      "Sound": "1436DE:Fallout4.esm",
+      "Action": "AttackB"
+    }
+  ]
+}

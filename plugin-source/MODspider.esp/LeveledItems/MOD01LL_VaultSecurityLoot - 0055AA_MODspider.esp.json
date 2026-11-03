@@ -1,0 +1,25 @@
+{
+  "FormKey": "0055AA:MODspider.esp",
+  "VersionControl": 8422,
+  "EditorID": "MOD01LL_VaultSecurityLoot",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0821B6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0821B4:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

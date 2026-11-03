@@ -1,0 +1,67 @@
+{
+  "FormKey": "001745:MODspider.esp",
+  "VersionControl": 8438,
+  "EditorID": "MOD01LCharRadSpiderLegendary",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "011979:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 18,
+        "Reference": "01949E:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 26,
+        "Reference": "01197D:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 34,
+        "Reference": "011982:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 40,
+        "Reference": "0194A0:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Reference": "0194A2:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Reference": "011986:MODspider.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 58,
+        "Reference": "01198A:MODspider.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "FormKey": "0086B5:MODspider.esp",
+  "MajorRecordFlagsRaw": 196608,
+  "VersionControl": 8431,
+  "EditorID": "MOD01TelevisionGlow",
+  "Fallout4MajorRecordFlags": [
+    "0x10000",
+    "Dangerous_OffLimits_InteriorCell"
+  ],
+  "ObjectBounds": {
+    "First": "-19, -11, -11",
+    "Second": "10, 11, 11"
+  },
+  "Time": -1,
+  "Radius": 1056,
+  "Color": "#00CFF1EE",
+  "Flags": [
+    "0x1",
+    "Flicker",
+    "ShadowSpotlight"
+  ],
+  "FalloffExponent": 1.0,
+  "FOV": 90.0,
+  "NearClip": 64.0,
+  "FlickerPeriod": 1.0,
+  "FlickerIntensityAmplitude": 1.0,
+  "FlickerMovementAmplitude": 0.1,
+  "Scalar": 1.0,
+  "Exponent": 2.0,
+  "GodRaysNearClip": 10.0,
+  "FadeValue": 1.0,
+  "MajorFlags": [
+    "RandomAnimStart",
+    "0x20000"
+  ]
+}

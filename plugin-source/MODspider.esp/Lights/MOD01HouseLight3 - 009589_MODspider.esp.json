@@ -1,0 +1,30 @@
+{
+  "FormKey": "009589:MODspider.esp",
+  "MajorRecordFlagsRaw": 131072,
+  "VersionControl": 8433,
+  "EditorID": "MOD01HouseLight3",
+  "Fallout4MajorRecordFlags": [
+    "Dangerous_OffLimits_InteriorCell"
+  ],
+  "ObjectBounds": {
+    "First": "-19, -11, -11",
+    "Second": "10, 11, 11"
+  },
+  "Time": -1,
+  "Radius": 800,
+  "Color": "#00D2D8EC",
+  "Flags": [
+    "0x1",
+    "ShadowSpotlight"
+  ],
+  "FalloffExponent": 1.0,
+  "FOV": 120.0,
+  "NearClip": 32.0,
+  "FlickerPeriod": 1.0,
+  "Scalar": 1.0,
+  "Exponent": 2.0,
+  "FadeValue": 1.0,
+  "MajorFlags": [
+    "0x20000"
+  ]
+}

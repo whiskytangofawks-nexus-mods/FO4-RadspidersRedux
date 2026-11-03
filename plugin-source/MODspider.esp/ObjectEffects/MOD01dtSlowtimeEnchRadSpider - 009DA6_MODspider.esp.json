@@ -1,0 +1,24 @@
+{
+  "FormKey": "009DA6:MODspider.esp",
+  "VersionControl": 8434,
+  "EditorID": "MOD01dtSlowtimeEnchRadSpider",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Rad Spider Poison"
+  },
+  "Flags": [
+    "ExtendDurationOnRecast"
+  ],
+  "CastType": "FireAndForget",
+  "TargetType": "Touch",
+  "EnchantType": "Enchantment",
+  "Effects": [
+    {
+      "BaseEffect": "009DA4:MODspider.esp",
+      "Data": {
+        "Magnitude": 1.0,
+        "Duration": 20
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "FormKey": "013936:MODspider.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8436,
+  "EditorID": "CustomMaterialSwap01013934",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\KitchenScale01.BGSM",
+      "ReplacementMaterial": "weapons\\combatshotgun\\TGunGrip1SH.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

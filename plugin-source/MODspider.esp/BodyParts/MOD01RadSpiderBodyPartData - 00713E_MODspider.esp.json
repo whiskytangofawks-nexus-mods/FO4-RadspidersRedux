@@ -1,0 +1,60 @@
+{
+  "FormKey": "00713E:MODspider.esp",
+  "VersionControl": 8426,
+  "EditorID": "MOD01RadSpiderBodyPartData",
+  "Model": {
+    "File": "Actors\\Radscorpion\\CharacterAssets\\skeleton.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Root"
+      },
+      "PartNode": "Root",
+      "VatsTarget": "Root",
+      "DamageMult": 1.0,
+      "ExplodableDebrisScale": 1.0,
+      "SeverableDebrisScale": 1.0,
+      "ExplodableLimbReplacementScale": 1.0,
+      "Type": "Root",
+      "OnCrippleDebrisScale": 1.0,
+      "LimbReplacementModel": "",
+      "GoreTargetBone": "BASE Meshes\\Actors\\Radscorpion\\CharacterAssets\\skeleton.nif",
+      "TextureFilesHashes": "[]",
+      "HitReactionStart": "BASE Meshes\\Actors\\Radscorpion\\CharacterAssets\\skeleton.nif",
+      "HitReactionEnd": "BASE Meshes\\Actors\\Radscorpion\\CharacterAssets\\skeleton.nif",
+      "TwistVariablePrefix": ""
+    },
+    {
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Exoskeleton"
+      },
+      "PartNode": "Hub",
+      "VatsTarget": "Hub",
+      "DamageMult": 1.0,
+      "ExplodableExplosion": "0824EF:Fallout4.esm",
+      "ExplodableDebrisScale": 1.0,
+      "SeverableDebrisScale": 1.0,
+      "ExplodableImpactData": "07D6AB:Fallout4.esm",
+      "ExplodableLimbReplacementScale": 1.0,
+      "Type": "Head2",
+      "HealthPercent": 0.11764705882352941,
+      "ActorValue": "0002CA:Fallout4.esm",
+      "ToHitChance": 0.21568627450980393,
+      "ExplosionChance": 0.39215686274509803,
+      "NonLethalDismembermentChance": 0.39215686274509803,
+      "ExplodableDecalCount": 2,
+      "GeometrySegmentIndex": 3,
+      "OnCrippleDebrisScale": 1.0,
+      "LimbReplacementModel": "Actors\\Radscorpion\\CharacterAssets\\RadscorpionReplaceStinger.nif",
+      "GoreTargetBone": "TailStinger",
+      "TextureFilesHashes": "[]",
+      "HitReactionStart": "BASE Meshes\\Actors\\Radscorpion\\CharacterAssets\\skeleton.nif",
+      "HitReactionEnd": "BASE Meshes\\Actors\\Radscorpion\\CharacterAssets\\skeleton.nif",
+      "TwistVariablePrefix": ""
+    }
+  ]
+}

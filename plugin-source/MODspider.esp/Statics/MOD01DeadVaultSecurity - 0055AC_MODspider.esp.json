@@ -1,0 +1,16 @@
+{
+  "FormKey": "0055AC:MODspider.esp",
+  "VersionControl": 8558,
+  "EditorID": "MOD01DeadVaultSecurity",
+  "ObjectBounds": {
+    "First": "-23, -42, 0",
+    "Second": "49, 47, 58"
+  },
+  "Model": {
+    "File": "RadspiderMod\\SetDressing\\vaulttecskeleton.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

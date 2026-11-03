@@ -1,0 +1,25 @@
+{
+  "FormKey": "00F739:MODspider.esp",
+  "VersionControl": 8433,
+  "EditorID": "MOD01AbRaceRadSpider",
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Type": "Ability",
+  "Effects": [
+    {
+      "BaseEffect": "02866B:Fallout4.esm",
+      "Data": {}
+    },
+    {
+      "BaseEffect": "1090A7:Fallout4.esm",
+      "Data": {}
+    },
+    {
+      "BaseEffect": "0E36FA:Fallout4.esm",
+      "Data": {}
+    }
+  ]
+}

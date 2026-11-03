@@ -1,0 +1,45 @@
+{
+  "FormKey": "00D87D:MODspider.esp",
+  "MajorRecordFlagsRaw": 67108864,
+  "VersionControl": 8423,
+  "EditorID": "MOD01EasterEgg",
+  "Fallout4MajorRecordFlags": [
+    "0x4000000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "Default1StateActivator",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptStringProperty",
+            "Name": "Anim",
+            "Data": "stage2"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-16, -15, 98",
+    "Second": "14, 16, 122"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Easter Egg"
+  },
+  "Model": {
+    "File": "Interiors\\RedRocket\\RedR_ButtonBox.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "ActivationSound": "1CF633:Fallout4.esm",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Activate"
+  },
+  "Flags": [],
+  "MajorFlags": [
+    "NavMeshGenerationFilter"
+  ]
+}

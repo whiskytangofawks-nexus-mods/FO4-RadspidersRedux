@@ -1,0 +1,27 @@
+{
+  "FormKey": "0293BA:MODspider.esp",
+  "VersionControl": 8558,
+  "EditorID": "RadSpiderQueenEncExplosion",
+  "ObjectBounds": {
+    "First": "-884, -884, -686",
+    "Second": "877, 879, 776"
+  },
+  "Model": {
+    "File": "Effects\\ExplosionNuke01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "ObjectEffect": "249F37:Fallout4.esm",
+  "Sound1": "0AC7B7:Fallout4.esm",
+  "PlacedObject": "006215:MODspider.esp",
+  "Force": 150.0,
+  "OuterRadius": 75.0,
+  "Flags": [
+    "0x1",
+    "AlwaysUsesWorldOrientation",
+    "KnockDownAlways",
+    "PushExplosionSourceRefOnly",
+    "SkipUnderwaterTests"
+  ],
+  "SoundLevel": "Normal",
+  "Stagger": "Medium"
+}

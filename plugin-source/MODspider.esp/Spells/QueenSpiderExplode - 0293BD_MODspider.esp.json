@@ -1,0 +1,25 @@
+{
+  "FormKey": "0293BD:MODspider.esp",
+  "VersionControl": 8558,
+  "EditorID": "QueenSpiderExplode",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Egg Clutch"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Type": "Ability",
+  "Effects": [
+    {
+      "BaseEffect": "1FE6BB:Fallout4.esm",
+      "Data": {}
+    },
+    {
+      "BaseEffect": "0293BC:MODspider.esp",
+      "Data": {}
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "FormKey": "011982:MODspider.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 8558,
+  "EditorID": "MOD01EncRadSpider04Legendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-52, -126, 0",
+    "Second": "52, 105, 69"
+  },
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 48,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 34
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3639",
+  "Factions": [
+    {
+      "Faction": "000FAA:MODspider.esp"
+    }
+  ],
+  "DeathItem": "000FAD:MODspider.esp",
+  "Voice": "0636A5:Fallout4.esm",
+  "DefaultTemplate": "011981:MODspider.esp",
+  "TemplateActors": {
+    "TraitTemplate": "011981:MODspider.esp",
+    "StatsTemplate": "011981:MODspider.esp",
+    "FactionsTemplate": "011981:MODspider.esp",
+    "AiDataTemplate": "011981:MODspider.esp",
+    "AiPackagesTemplate": "011981:MODspider.esp",
+    "ScriptTemplate": "011981:MODspider.esp",
+    "DefPackListTemplate": "011981:MODspider.esp",
+    "AttackDataTemplate": "011981:MODspider.esp"
+  },
+  "Race": "00202B:MODspider.esp",
+  "ActorEffect": [
+    "1FA242:Fallout4.esm",
+    "00F739:MODspider.esp"
+  ],
+  "Skin": "000F9B:MODspider.esp",
+  "FarAwayModel": "000F9B:MODspider.esp",
+  "AttackRace": "0636AB:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 400.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 160.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 550.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 170.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "000F9E:MODspider.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 2000,
+  "AggroRadiusWarnOrAttack": 1500,
+  "AggroRadiusAttack": 1000,
+  "Packages": [
+    "042A1C:Fallout4.esm"
+  ],
+  "Keywords": [
+    "22FC80:Fallout4.esm",
+    "1CF26C:Fallout4.esm"
+  ],
+  "Class": "05F96F:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Radspider Queen"
+  },
+  "CalculatedHealth": 90,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 63,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "000FAF:MODspider.esp",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "1443D8:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

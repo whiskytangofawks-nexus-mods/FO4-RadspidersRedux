@@ -1,0 +1,30 @@
+{
+  "FormKey": "0086CB:MODspider.esp",
+  "MajorRecordFlagsRaw": 131072,
+  "VersionControl": 8431,
+  "EditorID": "MOD01SmallLight",
+  "Fallout4MajorRecordFlags": [
+    "Dangerous_OffLimits_InteriorCell"
+  ],
+  "ObjectBounds": {
+    "First": "-9, -10, -18",
+    "Second": "9, 10, 12"
+  },
+  "Time": -1,
+  "Radius": 40,
+  "Color": "#009FCDE8",
+  "Flags": [
+    "0x1"
+  ],
+  "FalloffExponent": 1.0,
+  "FOV": 90.0,
+  "NearClip": 2.0,
+  "FlickerPeriod": 1.0,
+  "Scalar": 1.0,
+  "Exponent": 2.0,
+  "FadeValue": 1.0,
+  "Lens": "1641C1:Fallout4.esm",
+  "MajorFlags": [
+    "0x20000"
+  ]
+}

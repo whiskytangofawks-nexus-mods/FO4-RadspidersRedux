@@ -1,0 +1,16 @@
+{
+  "FormKey": "00D0DE:MODspider.esp",
+  "VersionControl": 8423,
+  "EditorID": "MOD01EasterEggMessage",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "You found the easter egg! I bet if your parents were not killed in that atomic blast they would be so proud!\r\nWay to go kiddo! \r\n\r\nYou are a total pro at finding a little red button and clicking it with no idea of what it would do! \r\nIt didn't explode so count yourself lucky!"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Easter Egg!"
+  },
+  "Flags": [
+    "MessageBox"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ModKey": "MODspider.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Stats": {
+      "Version": 0.95,
+      "NextFormID": 173145
+    },
+    "Author": "Oakland Thomas Elliff",
+    "INTV": "0x01000000"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "FormKey": "000FA5:MODspider.esp",
+  "VersionControl": 8558,
+  "EditorID": "MOD01RadSpider02AA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "00202B:MODspider.esp",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "RadspiderMod\\RadSpider\\RadSpider.nif",
+      "Data": "0x0400000000000000000000000000000000000000",
+      "MaterialSwap": "1BC0E6:Fallout4.esm"
+    }
+  },
+  "FootstepSound": "05258A:Fallout4.esm",
+  "ArtObject": "000FA1:MODspider.esp",
+  "BoneData": {}
+}

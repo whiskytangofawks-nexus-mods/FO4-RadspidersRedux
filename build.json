@@ -1,0 +1,4 @@
+{"version":1,"steps":[
+{"copy":["MODspider - Main.ba2","MODspider - Textures.ba2"]},
+{"compile":["MODspider.esp"]}
+]}

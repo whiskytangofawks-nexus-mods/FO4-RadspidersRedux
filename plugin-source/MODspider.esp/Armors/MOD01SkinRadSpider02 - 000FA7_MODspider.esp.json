@@ -1,0 +1,22 @@
+{
+  "FormKey": "000FA7:MODspider.esp",
+  "VersionControl": 8437,
+  "EditorID": "MOD01SkinRadSpider02",
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "00202B:MODspider.esp",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "000FA5:MODspider.esp"
+    }
+  ],
+  "Unused": "0x000000"
+}

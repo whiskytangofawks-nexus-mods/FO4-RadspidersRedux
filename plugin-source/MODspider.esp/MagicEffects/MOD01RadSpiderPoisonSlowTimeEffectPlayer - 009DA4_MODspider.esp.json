@@ -1,0 +1,44 @@
+{
+  "FormKey": "009DA4:MODspider.esp",
+  "VersionControl": 8434,
+  "EditorID": "MOD01RadSpiderPoisonSlowTimeEffectPlayer",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Rad Spider Poison"
+  },
+  "Keywords": [
+    "1D4AB6:Fallout4.esm"
+  ],
+  "Flags": [
+    "Recover",
+    "FXPersist"
+  ],
+  "ResistValue": "0002E4:Fallout4.esm",
+  "SpellmakingCastingTime": 10.0,
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "SlowTime"
+  },
+  "CastType": "FireAndForget",
+  "TargetType": "Touch",
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Slows time for <dur> seconds."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Unknown1": "0x83D541",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasPerk",
+        "Unknown2": 39703,
+        "ParameterOneRecord": "0A2776:Fallout4.esm",
+        "ParameterOneNumber": 665462
+      }
+    }
+  ]
+}

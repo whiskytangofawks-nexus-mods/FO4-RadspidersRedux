@@ -1,0 +1,124 @@
+{
+  "FormKey": "01949D:MODspider.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 8438,
+  "EditorID": "MOD01EncRadSpider02",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-52, -126, 0",
+    "Second": "52, 105, 69"
+  },
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 27,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 18
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3636",
+  "Factions": [
+    {
+      "Faction": "000FAA:MODspider.esp"
+    }
+  ],
+  "Voice": "0636A5:Fallout4.esm",
+  "DefaultTemplate": "0111DB:MODspider.esp",
+  "TemplateActors": {
+    "FactionsTemplate": "0111DB:MODspider.esp",
+    "AiDataTemplate": "0111DB:MODspider.esp",
+    "AiPackagesTemplate": "0111DB:MODspider.esp",
+    "ScriptTemplate": "0111DB:MODspider.esp",
+    "DefPackListTemplate": "0111DB:MODspider.esp",
+    "AttackDataTemplate": "0111DB:MODspider.esp"
+  },
+  "Race": "00202B:MODspider.esp",
+  "ActorEffect": [
+    "000FA0:MODspider.esp"
+  ],
+  "Skin": "000FA7:MODspider.esp",
+  "FarAwayModel": "000FA7:MODspider.esp",
+  "AttackRace": "0636AB:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 200.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 160.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 250.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 70.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 2000,
+  "AggroRadiusWarnOrAttack": 1500,
+  "AggroRadiusAttack": 1000,
+  "Packages": [
+    "042A1C:Fallout4.esm"
+  ],
+  "Keywords": [
+    "22FC80:Fallout4.esm",
+    "1F31B7:Fallout4.esm",
+    "123DD4:Fallout4.esm"
+  ],
+  "Class": "05F96F:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Glowing Radspider"
+  },
+  "CalculatedHealth": 90,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 63,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "000FAF:MODspider.esp",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.8,
+  "NAM7": 0.0,
+  "HeightMax": 0.8,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "1443D8:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

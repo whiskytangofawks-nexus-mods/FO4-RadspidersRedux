@@ -1,0 +1,18 @@
+{
+  "FormKey": "00D0E1:MODspider.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8558,
+  "EditorID": "CustomMaterialSwap0100D0DF",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\DeathClawEgg\\Egg.BGSM",
+      "ReplacementMaterial": "Props\\ToyBlocks\\ToyBlocks01.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

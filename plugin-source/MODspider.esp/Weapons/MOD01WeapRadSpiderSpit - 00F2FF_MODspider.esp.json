@@ -1,0 +1,60 @@
+{
+  "FormKey": "00F2FF:MODspider.esp",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 8558,
+  "EditorID": "MOD01WeapRadSpiderSpit",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "PreviewTransform": "031C13:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Acid Spray"
+  },
+  "Model": {
+    "File": "Weapons\\DummyWeapon.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "2049E5:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Ammo": "00F300:MODspider.esp",
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MinRange": 500.0,
+  "MaxRange": 30000.0,
+  "AttackDelay": 5.0,
+  "Flags": [
+    "CritEffectOnDeath",
+    "CannotDrop",
+    "NotPlayable"
+  ],
+  "AnimationType": "Gun",
+  "Weight": 3.0,
+  "BaseDamage": 5,
+  "SoundLevel": "Normal",
+  "AnimationAttackSeconds": 2.0,
+  "ActionPointCost": 5.0,
+  "Unknown3": 2139095039,
+  "ExtraData": {
+    "AnimationFireSeconds": 0.7,
+    "RumbleLeftMotorStrength": 0.05,
+    "RumbleRightMotorStrength": 0.05,
+    "RumbleDuration": 0.1,
+    "SightedTransitionSeconds": 0.25,
+    "NumProjectiles": 1
+  },
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "ImpactDataSet": "108175:Fallout4.esm",
+  "AimModel": "108173:Fallout4.esm",
+  "Zoom": "04B246:Fallout4.esm",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

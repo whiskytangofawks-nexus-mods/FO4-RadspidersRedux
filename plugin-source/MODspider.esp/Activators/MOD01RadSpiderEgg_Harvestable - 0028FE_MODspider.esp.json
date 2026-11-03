@@ -1,0 +1,34 @@
+{
+  "FormKey": "0028FE:MODspider.esp",
+  "VersionControl": 8558,
+  "EditorID": "MOD01RadSpiderEgg_Harvestable",
+  "ObjectBounds": {
+    "First": "-6, -6, -6",
+    "Second": "6, 6, 6"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Rad Spider Egg"
+  },
+  "Model": {
+    "File": "RadspiderMod\\SetDressing\\RadSpiderEgg.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 5,
+      "Flags": [
+        "LargeActorDestroys"
+      ]
+    }
+  },
+  "Keywords": [
+    "12A26F:Fallout4.esm"
+  ],
+  "MarkerColor": "#00CC4C33",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Take"
+  },
+  "Flags": []
+}
