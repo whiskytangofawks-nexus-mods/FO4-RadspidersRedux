@@ -14,13 +14,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "PMirelurkQueenSpitImpact",
-            "Object": "0BB962:Fallout4.esm"
+            "Name": "PAmmoMirelurkQueen",
+            "Object": "00F300:MODspider.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "PAmmoMirelurkQueen",
-            "Object": "00F300:MODspider.esp"
+            "Name": "PMirelurkQueenSpitImpact",
+            "Object": "0BB962:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -34,7 +34,8 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "XMarker"
+            "Name": "MirelurkQueenActiveSpawn",
+            "Object": "006213:MODspider.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -43,13 +44,12 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MirelurkQueenActiveSpawn",
-            "Object": "006213:MODspider.esp"
+            "Name": "PMirelurkQueenSpitImpact",
+            "Object": "0BB962:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "PMirelurkQueenSpitImpact",
-            "Object": "0BB962:Fallout4.esm"
+            "Name": "XMarker"
           }
         ]
       }

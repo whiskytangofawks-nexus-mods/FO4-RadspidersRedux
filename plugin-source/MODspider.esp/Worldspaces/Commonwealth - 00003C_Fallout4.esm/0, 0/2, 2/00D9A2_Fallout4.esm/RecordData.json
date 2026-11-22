@@ -347,18 +347,7 @@
       "CombinedMesh": 28861806
     }
   ],
-  "Timestamp": 8558,
-  "TemporaryTimestamp": 8558,
-  "TemporaryUnknownGroupData": 1,
   "Temporary": [
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0020C1:MODspider.esp",
-      "VersionControl": 8425,
-      "Base": "0D1FA7:Fallout4.esm",
-      "Position": "77951.266, 83241.01, 712",
-      "Rotation": "0, -0, 2.6000001"
-    },
     {
       "MutagenObjectType": "PlacedNpc",
       "FormKey": "001749:MODspider.esp",
@@ -394,6 +383,14 @@
       "LevelModifier": "Easy",
       "Position": "77955.66, 83323.445, 719.9437",
       "Rotation": "-0, 0, 3.1000001"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0020C1:MODspider.esp",
+      "VersionControl": 8425,
+      "Base": "0D1FA7:Fallout4.esm",
+      "Position": "77951.266, 83241.01, 712",
+      "Rotation": "0, -0, 2.6000001"
     }
   ],
   "MajorFlags": [

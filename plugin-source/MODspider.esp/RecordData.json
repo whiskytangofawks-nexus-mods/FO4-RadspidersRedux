@@ -3,10 +3,15 @@
   "GameRelease": "Fallout4",
   "ModHeader": {
     "Stats": {
-      "Version": 0.95,
-      "NextFormID": 173145
+      "Version": 0.95
     },
     "Author": "Oakland Thomas Elliff",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      }
+    ],
     "INTV": "0x01000000"
   }
 }

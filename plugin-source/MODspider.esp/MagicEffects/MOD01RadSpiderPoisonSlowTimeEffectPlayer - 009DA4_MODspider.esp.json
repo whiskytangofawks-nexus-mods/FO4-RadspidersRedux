@@ -31,7 +31,6 @@
   "Conditions": [
     {
       "MutagenObjectType": "ConditionFloat",
-      "Unknown1": "0x83D541",
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
         "Function": "HasPerk",

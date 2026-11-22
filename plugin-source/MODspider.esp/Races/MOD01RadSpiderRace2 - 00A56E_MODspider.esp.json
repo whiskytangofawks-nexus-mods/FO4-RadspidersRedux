@@ -141,11 +141,11 @@
     }
   },
   "MovementTypeNames": [
-    "WALK",
+    "BLDO",
     "RUN1",
     "SNEK",
-    "BLDO",
-    "SWIM"
+    "SWIM",
+    "WALK"
   ],
   "Voices": {
     "Male": "0636A5:Fallout4.esm",
@@ -155,99 +155,6 @@
   "FacegenMainClamp": 5.0,
   "FacegenFaceClamp": 3.0,
   "Attacks": [
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 0.5,
-        "AttackAngle": 90.0,
-        "StrikeAngle": 45.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "meleeStart_9_Mirrored",
-      "RequiredSlot": "01A02F:Fallout4.esm",
-      "Description": "defence use for Right side"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
-        "Spell": "115EB0:Fallout4.esm",
-        "Flags": [
-          "PowerAttack"
-        ],
-        "StrikeAngle": 35.0,
-        "ActionPointsMult": 1.0,
-        "StaggerOffset": 1
-      },
-      "AttackEvent": "meleeStart_4_Mirrored",
-      "RequiredSlot": "12FB50:Fallout4.esm"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 0.5,
-        "StrikeAngle": 35.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "meleeStart_1_Mirrored",
-      "RequiredSlot": "013F42:Fallout4.esm"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 0.5,
-        "AttackAngle": -90.0,
-        "StrikeAngle": 45.0,
-        "ActionPointsMult": 1.0,
-        "StaggerOffset": 1
-      },
-      "AttackEvent": "meleeStart_9",
-      "RequiredSlot": "01A02F:Fallout4.esm",
-      "Description": "defence use for left side"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
-        "Flags": [
-          "RotatingAttack"
-        ],
-        "AttackAngle": -90.0,
-        "StrikeAngle": 45.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "meleeStart_3",
-      "RequiredSlot": "0A2710:Fallout4.esm"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
-        "Spell": "115EB0:Fallout4.esm",
-        "Flags": [
-          "PowerAttack"
-        ],
-        "StrikeAngle": 35.0,
-        "ActionPointsMult": 1.0,
-        "StaggerOffset": 1
-      },
-      "AttackEvent": "meleeStart_4",
-      "RequiredSlot": "12FB50:Fallout4.esm"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 0.8,
-        "Flags": [
-          "PowerAttack"
-        ],
-        "StrikeAngle": 35.0,
-        "ActionPointsMult": 1.0,
-        "StaggerOffset": 1
-      },
-      "AttackEvent": "meleeStart_2",
-      "RequiredSlot": "013F45:Fallout4.esm"
-    },
     {
       "AttackData": {
         "DamageMult": 1.0,
@@ -269,6 +176,56 @@
     {
       "AttackData": {
         "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_10_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1_Mirrored",
+      "RequiredSlot": "013F42:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.8,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_2",
+      "RequiredSlot": "013F45:Fallout4.esm"
+    },
+    {
+      "AttackData": {},
+      "AttackEvent": "meleeStart_2_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": -90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3",
+      "RequiredSlot": "0A2710:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
         "Chance": 1.0,
         "Flags": [
           "RotatingAttack"
@@ -283,26 +240,84 @@
     {
       "AttackData": {
         "DamageMult": 1.0,
-        "Chance": 0.5,
+        "Chance": 1.0,
+        "Spell": "115EB0:Fallout4.esm",
+        "Flags": [
+          "PowerAttack"
+        ],
         "StrikeAngle": 35.0,
         "ActionPointsMult": 1.0,
         "StaggerOffset": 1
       },
-      "AttackEvent": "meleeStart_8_Mirrored",
-      "RequiredSlot": "049BE6:Fallout4.esm",
-      "Description": "Right Forward Attack"
+      "AttackEvent": "meleeStart_4",
+      "RequiredSlot": "12FB50:Fallout4.esm"
     },
     {
       "AttackData": {
         "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115EB0:Fallout4.esm",
+        "Flags": [
+          "PowerAttack"
+        ],
         "StrikeAngle": 35.0,
-        "ActionPointsMult": 1.0
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
       },
-      "AttackEvent": "syncAttackBloodbugHumanSyphon1stP_Bloodbug"
+      "AttackEvent": "meleeStart_4_Mirrored",
+      "RequiredSlot": "12FB50:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115EB0:Fallout4.esm",
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": -90.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_5",
+      "RequiredSlot": "12FB50:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115EB0:Fallout4.esm",
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": 90.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_5_Mirrored",
+      "RequiredSlot": "12FB50:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.8,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "AttackAngle": 90.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_6",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "2 hit Forward Attack"
     },
     {
       "AttackData": {},
-      "AttackEvent": "meleeStart_2_Mirrored"
+      "AttackEvent": "meleeStart_6_Mirrored"
     },
     {
       "AttackData": {
@@ -325,6 +340,18 @@
         "ActionPointsMult": 1.0,
         "StaggerOffset": 1
       },
+      "AttackEvent": "meleeStart_7_Mirrored",
+      "RequiredSlot": "049BE6:Fallout4.esm",
+      "Description": "Right Strafe Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
       "AttackEvent": "meleeStart_8",
       "RequiredSlot": "0A2710:Fallout4.esm",
       "Description": "Left Forward Attack"
@@ -337,9 +364,34 @@
         "ActionPointsMult": 1.0,
         "StaggerOffset": 1
       },
-      "AttackEvent": "meleeStart_7_Mirrored",
+      "AttackEvent": "meleeStart_8_Mirrored",
       "RequiredSlot": "049BE6:Fallout4.esm",
-      "Description": "Right Strafe Attack"
+      "Description": "Right Forward Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "AttackAngle": -90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_9",
+      "RequiredSlot": "01A02F:Fallout4.esm",
+      "Description": "defence use for left side"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "AttackAngle": 90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_9_Mirrored",
+      "RequiredSlot": "01A02F:Fallout4.esm",
+      "Description": "defence use for Right side"
     },
     {
       "AttackData": {
@@ -347,59 +399,7 @@
         "StrikeAngle": 35.0,
         "ActionPointsMult": 1.0
       },
-      "AttackEvent": "meleeStart_10_Mirrored"
-    },
-    {
-      "AttackData": {},
-      "AttackEvent": "meleeStart_6_Mirrored"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
-        "Spell": "115EB0:Fallout4.esm",
-        "Flags": [
-          "RotatingAttack"
-        ],
-        "AttackAngle": -90.0,
-        "StrikeAngle": 90.0,
-        "ActionPointsMult": 1.0,
-        "StaggerOffset": 1
-      },
-      "AttackEvent": "meleeStart_5",
-      "RequiredSlot": "12FB50:Fallout4.esm"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 0.8,
-        "Flags": [
-          "PowerAttack"
-        ],
-        "AttackAngle": 90.0,
-        "StrikeAngle": 35.0,
-        "ActionPointsMult": 1.0,
-        "StaggerOffset": 1
-      },
-      "AttackEvent": "meleeStart_6",
-      "RequiredSlot": "049BE7:Fallout4.esm",
-      "Description": "2 hit Forward Attack"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
-        "Spell": "115EB0:Fallout4.esm",
-        "Flags": [
-          "RotatingAttack"
-        ],
-        "AttackAngle": 90.0,
-        "StrikeAngle": 90.0,
-        "ActionPointsMult": 1.0,
-        "StaggerOffset": 1
-      },
-      "AttackEvent": "meleeStart_5_Mirrored",
-      "RequiredSlot": "12FB50:Fallout4.esm"
+      "AttackEvent": "syncAttackBloodbugHumanSyphon1stP_Bloodbug"
     }
   ],
   "BodyData": {

@@ -19,39 +19,22 @@
         ]
       },
       {
-        "Name": "defaultdisablehavokonload",
-        "Properties": [
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "HavokOnActivate"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "HavokOnZKey"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "HavokOnHit"
-          }
-        ]
-      },
-      {
         "Name": "TrapIED",
         "Properties": [
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "TrapDisarmXPReward",
-            "Object": "22499C:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "TrapIEDExplosion",
-            "Object": "1CFB0F:Fallout4.esm"
-          },
           {
             "MutagenObjectType": "ScriptBoolProperty",
             "Name": "DisarmDisables",
             "Data": true
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DisarmSound",
+            "Object": "1CF633:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "TrapDisarmXPReward",
+            "Object": "22499C:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -60,8 +43,25 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "DisarmSound",
-            "Object": "1CF633:Fallout4.esm"
+            "Name": "TrapIEDExplosion",
+            "Object": "1CFB0F:Fallout4.esm"
+          }
+        ]
+      },
+      {
+        "Name": "defaultdisablehavokonload",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "HavokOnActivate"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "HavokOnHit"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "HavokOnZKey"
           }
         ]
       }

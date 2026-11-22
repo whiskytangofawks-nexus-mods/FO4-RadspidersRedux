@@ -392,19 +392,7 @@
       "CombinedMesh": 2691242535
     }
   ],
-  "Timestamp": 8558,
-  "UnknownGroupData": 1,
-  "TemporaryTimestamp": 8558,
-  "TemporaryUnknownGroupData": 1,
   "Temporary": [
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0055AF:MODspider.esp",
-      "VersionControl": 8422,
-      "Base": "0055AB:MODspider.esp",
-      "Position": "-90012.9, 54536.23, 5505.2847",
-      "Rotation": "-0.41178906, 0.012870999, 2.3999274"
-    },
     {
       "MutagenObjectType": "PlacedObject",
       "FormKey": "0055AE:MODspider.esp",
@@ -412,6 +400,14 @@
       "Base": "0055AC:MODspider.esp",
       "Position": "-90013.195, 54536.234, 5505.2847",
       "Rotation": "-0.39999902, -0, 2.4000006"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0055AF:MODspider.esp",
+      "VersionControl": 8422,
+      "Base": "0055AB:MODspider.esp",
+      "Position": "-90012.9, 54536.23, 5505.2847",
+      "Rotation": "-0.41178906, 0.012870999, 2.3999274"
     },
     {
       "MutagenObjectType": "PlacedObject",

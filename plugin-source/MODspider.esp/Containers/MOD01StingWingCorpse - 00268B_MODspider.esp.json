@@ -9,13 +9,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "OpenSound",
-            "Object": "0A5013:Fallout4.esm"
+            "Name": "CloseSound",
+            "Object": "0A5014:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "CloseSound",
-            "Object": "0A5014:Fallout4.esm"
+            "Name": "OpenSound",
+            "Object": "0A5013:Fallout4.esm"
           }
         ]
       }

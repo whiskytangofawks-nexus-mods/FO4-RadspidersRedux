@@ -18193,10 +18193,6 @@
       ]
     }
   ],
-  "Timestamp": 8558,
-  "UnknownGroupData": 1,
-  "PersistentTimestamp": 8558,
-  "PersistentUnknownGroupData": 1,
   "Persistent": [
     {
       "MutagenObjectType": "PlacedObject",
@@ -18821,9 +18817,30 @@
       "Position": "773.541, 3831.8215, 133.48512"
     }
   ],
-  "TemporaryTimestamp": 8558,
-  "TemporaryUnknownGroupData": 1,
   "Temporary": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0206EB:MODspider.esp",
+      "VersionControl": 8439,
+      "Base": "023FD6:Fallout4.esm",
+      "Position": "-2871.2776, 6162.985, 353.2989",
+      "Rotation": "0, -0, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0206EC:MODspider.esp",
+      "VersionControl": 8439,
+      "Base": "023FBF:Fallout4.esm",
+      "Position": "-3015.2776, 6002.985, -638.7011"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0206ED:MODspider.esp",
+      "VersionControl": 8439,
+      "Base": "023FD6:Fallout4.esm",
+      "Position": "-2871.2776, 5906.985, 353.2989",
+      "Rotation": "0, -0, 1.5707964"
+    },
     {
       "MutagenObjectType": "PlacedObject",
       "FormKey": "0206EE:MODspider.esp",
@@ -39574,6 +39591,14 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
+      "FormKey": "02108A:MODspider.esp",
+      "VersionControl": 8439,
+      "Base": "024EC0:MODspider.esp",
+      "Position": "-2957.0044, 1824.7991, -16.641418",
+      "Rotation": "0, -0, 1"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
       "FormKey": "02108C:MODspider.esp",
       "VersionControl": 8439,
       "Base": "01E34E:Fallout4.esm",
@@ -41597,6 +41622,15 @@
     },
     {
       "MutagenObjectType": "PlacedNpc",
+      "FormKey": "02118B:MODspider.esp",
+      "VersionControl": 8558,
+      "Base": "000FB8:MODspider.esp",
+      "LevelModifier": "Medium",
+      "Position": "-3248.0679, 2427.4272, 2.3855896",
+      "Rotation": "-0, 0, 5.7831855"
+    },
+    {
+      "MutagenObjectType": "PlacedNpc",
       "FormKey": "02118C:MODspider.esp",
       "VersionControl": 8558,
       "Base": "000FB8:MODspider.esp",
@@ -41827,38 +41861,6 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
-      "FormKey": "0206EB:MODspider.esp",
-      "VersionControl": 8439,
-      "Base": "023FD6:Fallout4.esm",
-      "Position": "-2871.2776, 6162.985, 353.2989",
-      "Rotation": "0, -0, 1.5707964"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0206EC:MODspider.esp",
-      "VersionControl": 8439,
-      "Base": "023FBF:Fallout4.esm",
-      "Position": "-3015.2776, 6002.985, -638.7011"
-    },
-    {
-      "MutagenObjectType": "PlacedNpc",
-      "FormKey": "02118B:MODspider.esp",
-      "VersionControl": 8558,
-      "Base": "000FB8:MODspider.esp",
-      "LevelModifier": "Medium",
-      "Position": "-3248.0679, 2427.4272, 2.3855896",
-      "Rotation": "-0, 0, 5.7831855"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "02108A:MODspider.esp",
-      "VersionControl": 8439,
-      "Base": "024EC0:MODspider.esp",
-      "Position": "-2957.0044, 1824.7991, -16.641418",
-      "Rotation": "0, -0, 1"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
       "FormKey": "025663:MODspider.esp",
       "VersionControl": 8440,
       "Base": "023DC8:Fallout4.esm",
@@ -42008,6 +42010,14 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
+      "FormKey": "025673:MODspider.esp",
+      "VersionControl": 8440,
+      "Base": "023FA5:Fallout4.esm",
+      "Scale": 1.4,
+      "Position": "161.06435, 3824.0002, -59.247044"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
       "FormKey": "025674:MODspider.esp",
       "VersionControl": 8440,
       "Base": "1C9080:Fallout4.esm",
@@ -42061,28 +42071,12 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
-      "FormKey": "025673:MODspider.esp",
-      "VersionControl": 8440,
-      "Base": "023FA5:Fallout4.esm",
-      "Scale": 1.4,
-      "Position": "161.06435, 3824.0002, -59.247044"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
       "FormKey": "025E17:MODspider.esp",
       "VersionControl": 8440,
       "Base": "023FA6:Fallout4.esm",
       "Scale": 1.3299999,
       "Position": "177.50836, 3812.2083, 170.517",
       "Rotation": "0, 0, 1.5707964"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0206ED:MODspider.esp",
-      "VersionControl": 8439,
-      "Base": "023FD6:Fallout4.esm",
-      "Position": "-2871.2776, 5906.985, 353.2989",
-      "Rotation": "0, -0, 1.5707964"
     }
   ],
   "MajorFlags": [
