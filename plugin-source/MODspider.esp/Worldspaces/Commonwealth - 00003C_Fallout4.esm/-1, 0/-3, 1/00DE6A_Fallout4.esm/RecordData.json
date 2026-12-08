@@ -399,7 +399,7 @@
       "VersionControl": 8422,
       "Base": "0055AC:MODspider.esp",
       "Position": "-90013.195, 54536.234, 5505.2847",
-      "Rotation": "-0.39999902, -0, 2.4000006"
+      "Rotation": "-0.39999902, 0, 2.4000006"
     },
     {
       "MutagenObjectType": "PlacedObject",

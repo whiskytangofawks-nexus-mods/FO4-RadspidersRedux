@@ -381,7 +381,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "102534.695, 74386.74, 482.0587",
-      "Rotation": "-0, 0, 0.80000013"
+      "Rotation": "0, 0, 0.80000013"
     },
     {
       "MutagenObjectType": "PlacedObject",

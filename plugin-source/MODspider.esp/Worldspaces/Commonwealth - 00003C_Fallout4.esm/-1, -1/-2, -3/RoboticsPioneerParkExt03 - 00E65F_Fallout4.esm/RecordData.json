@@ -983,7 +983,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "-50930.594, -73246.76, 2725.8022",
-      "Rotation": "-0, 0, 1.9"
+      "Rotation": "0, 0, 1.9"
     },
     {
       "MutagenObjectType": "PlacedNpc",

@@ -462,7 +462,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "-4124.351, 30833.547, 480.0952",
-      "Rotation": "-0, 0, 4.983186"
+      "Rotation": "0, 0, 4.983186"
     }
   ],
   "MajorFlags": [

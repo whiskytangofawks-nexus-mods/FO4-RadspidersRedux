@@ -1262,7 +1262,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "-85895.39, -44834.395, 2693.1946",
-      "Rotation": "-0, 0, 3.9831884"
+      "Rotation": "0, 0, 3.9831884"
     },
     {
       "MutagenObjectType": "PlacedNpc",
@@ -1271,7 +1271,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "-85665.33, -44985.832, 2655.9148",
-      "Rotation": "-0, 0, 1.2000006"
+      "Rotation": "0, 0, 1.2000006"
     },
     {
       "MutagenObjectType": "PlacedNpc",
@@ -1280,7 +1280,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "-85346.6, -44753.12, 2685.2905",
-      "Rotation": "-0, 0, 4.9831862"
+      "Rotation": "0, 0, 4.9831862"
     }
   ],
   "MajorFlags": [

@@ -725,7 +725,7 @@
       "Base": "11B0C4:Fallout4.esm",
       "Scale": 1.5,
       "Position": "-34074.34, -59112.277, 1302.033",
-      "Rotation": "0, -0, 5.4831862"
+      "Rotation": "0, 0, 5.4831862"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -750,7 +750,7 @@
       "VersionControl": 8424,
       "Base": "11B0C5:Fallout4.esm",
       "Position": "-34415.996, -58766.246, 1448.342",
-      "Rotation": "0, -0, 1.1000004"
+      "Rotation": "0, 0, 1.1000004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -809,7 +809,7 @@
       "Base": "11B0C4:Fallout4.esm",
       "Scale": 1.5999999,
       "Position": "-33528.81, -58313.94, 1406.708",
-      "Rotation": "0, -0, 2.8000004"
+      "Rotation": "0, 0, 2.8000004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -818,7 +818,7 @@
       "Base": "11B0C4:Fallout4.esm",
       "Scale": 1.5999999,
       "Position": "-33396.043, -58515.867, 1406.708",
-      "Rotation": "0, -0, 1.2000015"
+      "Rotation": "0, 0, 1.2000015"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -827,7 +827,7 @@
       "Base": "11B0C4:Fallout4.esm",
       "Scale": 1.5999999,
       "Position": "-33298.934, -58643.496, 1406.708",
-      "Rotation": "0, -0, 4.6000032"
+      "Rotation": "0, 0, 4.6000032"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -844,7 +844,7 @@
       "VersionControl": 8424,
       "Base": "11B0C5:Fallout4.esm",
       "Position": "-34442.91, -58677.3, 1630.1781",
-      "Rotation": "0, -0, 2.016817"
+      "Rotation": "0, 0, 2.016817"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -876,7 +876,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "-33538.848, -58685.676, 1400",
-      "Rotation": "-0, 0, 4.3831873"
+      "Rotation": "0, 0, 4.3831873"
     },
     {
       "MutagenObjectType": "PlacedNpc",
@@ -885,7 +885,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "-33513.992, -58430.5, 1414.8447",
-      "Rotation": "-0, 0, 5.5831866"
+      "Rotation": "0, 0, 5.5831866"
     },
     {
       "MutagenObjectType": "PlacedNpc",
@@ -894,7 +894,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "-33705.11, -58593.258, 1402.2133",
-      "Rotation": "-0, 0, 4.2831874"
+      "Rotation": "0, 0, 4.2831874"
     }
   ],
   "MajorFlags": [

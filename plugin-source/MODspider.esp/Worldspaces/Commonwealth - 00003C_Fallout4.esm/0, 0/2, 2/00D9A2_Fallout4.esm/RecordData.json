@@ -355,7 +355,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "78076.88, 83238.3, 722.1987",
-      "Rotation": "-0, 0, 4.6000004"
+      "Rotation": "0, 0, 4.6000004"
     },
     {
       "MutagenObjectType": "PlacedNpc",
@@ -364,7 +364,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "77844.54, 83125.766, 712",
-      "Rotation": "-0, 0, 1.2000004"
+      "Rotation": "0, 0, 1.2000004"
     },
     {
       "MutagenObjectType": "PlacedNpc",
@@ -373,7 +373,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "77969.24, 83065.13, 712",
-      "Rotation": "-0, 0, 0.3"
+      "Rotation": "0, 0, 0.3"
     },
     {
       "MutagenObjectType": "PlacedNpc",
@@ -382,7 +382,7 @@
       "Base": "000FB8:MODspider.esp",
       "LevelModifier": "Easy",
       "Position": "77955.66, 83323.445, 719.9437",
-      "Rotation": "-0, 0, 3.1000001"
+      "Rotation": "0, 0, 3.1000001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -390,7 +390,7 @@
       "VersionControl": 8425,
       "Base": "0D1FA7:Fallout4.esm",
       "Position": "77951.266, 83241.01, 712",
-      "Rotation": "0, -0, 2.6000001"
+      "Rotation": "0, 0, 2.6000001"
     }
   ],
   "MajorFlags": [
